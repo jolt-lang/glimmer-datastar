@@ -13,8 +13,8 @@
         ;; every ratom the page render derefs and re-renders when it changes.
         jolt-lang/glimmer
         {:git/url "https://github.com/jolt-lang/glimmer"
-         :git/tag "v0.2.1"
-         :git/sha "a61f5ef71f56033c7a6765f400a5978ee76b7b6b"}}
+         :git/tag "v0.2.2"
+         :git/sha "3fd4035693da0547d44780f719c998671e44a7bf"}}
 
  :aliases {:test {:extra-paths ["test"]
                  :main-opts   ["-m" "jolt.datastar.core-test"]}}

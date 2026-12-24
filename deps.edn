@@ -8,13 +8,13 @@
         ;; rather than core, so jolt.time must load first — see the ns form.
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time.git"
-         :git/sha "0bbbbe640ef3694859d9c569da0decf6290738df"}
+         :git/sha "126d9b9dcc2fad104f83d11a445585b28c58be0d"}
         ;; reagent-style reactive cells: the SSE live-render loop subscribes to
         ;; every ratom the page render derefs and re-renders when it changes.
         jolt-lang/glimmer
         {:git/url "https://github.com/jolt-lang/glimmer"
-         :git/tag "v0.2.3"
-         :git/sha "d5e1a3933a4fb2a67c9027f482132a53fda7eeed"}}
+         :git/tag "v0.2.5"
+         :git/sha "ac80cf5ba3a08a6bfbe0d459a843a55ed7b2b025"}}
 
  :aliases {:test {:extra-paths ["test"]
                  :main-opts   ["-m" "jolt.datastar.core-test"]}}

@@ -8,7 +8,7 @@
         ;; rather than core, so jolt.time must load first — see the ns form.
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time.git"
-         :git/sha "8aa684ab89915dff828bb9913783086f3d2c0700"}
+         :git/sha "bd367156de787e2886ea50af1ac2a4871f07627c"}
         ;; reagent-style reactive cells: the SSE live-render loop subscribes to
         ;; every ratom the page render derefs and re-renders when it changes.
         jolt-lang/glimmer
